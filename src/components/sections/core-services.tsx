@@ -26,8 +26,9 @@ const CoreServices = () => {
     }
   ];
 
-  return (
-    <section className="py-20 bg-white">
+    return (
+      <section id="services" className="py-20 bg-white">
+
       <div className="container mx-auto px-4 max-w-[1200px]">
         {/* Header Section */}
         <div className="text-center mb-16">
