@@ -253,7 +253,7 @@ const Header = () => {
 
             {/* CTA Button */}
             <a 
-              href="#contact" 
+              href="/#contact" 
               className="bg-[#4480ff] hover:bg-[#3366cc] text-white px-[18px] lg:px-[25px] py-[10px] lg:py-[13px] rounded-[10px] text-[14px] lg:text-[15px] font-bold transition-all duration-300 shadow-[0_4px_12px_rgba(68,128,255,0.3)] hover:-translate-y-1 hidden sm:block"
             >
               Contact Us
