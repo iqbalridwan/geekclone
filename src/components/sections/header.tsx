@@ -336,13 +336,13 @@ const Header = () => {
                       </a>
                     </div>
 
-                    <a 
-                      href="#contact" 
-                      onClick={() => setMobileOpen(false)}
-                      className="block w-full bg-[#4480ff] text-white text-center py-4 rounded-xl font-bold text-[16px] shadow-lg shadow-blue-200"
-                    >
-                      Contact Us
-                    </a>
+                      <a 
+                        href="/#contact" 
+                        onClick={() => setMobileOpen(false)}
+                        className="block w-full bg-[#4480ff] text-white text-center py-4 rounded-xl font-bold text-[16px] shadow-lg shadow-blue-200"
+                      >
+                        Contact Us
+                      </a>
 
                     <div className="flex items-center justify-center gap-4 pt-2">
                       {[
