@@ -67,8 +67,9 @@ const OurWorks: React.FC = () => {
     },
   ];
 
-  return (
-    <section className="py-[80px] md:py-[100px] bg-white">
+    return (
+      <section id="portfolio" className="py-[80px] md:py-[100px] bg-white">
+
       <div className="container mx-auto px-[1.5rem] max-w-[1200px]">
         {/* Header Section */}
         <div className="text-center mb-[60px]">
