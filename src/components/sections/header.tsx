@@ -28,52 +28,52 @@ import {
 /**
  * Navigation items configuration
  */
-const navItems = [
-  {
-    name: "Company",
-    dropdown: [
-      { name: "About Us", href: "#about" },
-      { name: "Our Team", href: "#team" },
-      { name: "Careers", href: "#careers" },
-      { name: "Certifications", href: "#certifications" },
-    ]
-  },
-  {
-    name: "Services",
-    dropdown: [
-      { name: "Custom Software", href: "#services" },
-      { name: "IT Manpower", href: "#services" },
-      { name: "Web Development", href: "#services" },
-      { name: "Mobile Development", href: "#services" },
-      { name: "UI/UX Design", href: "#services" },
-      { name: "System Testing", href: "#services" },
-    ]
-  },
-  {
-    name: "Product",
-    dropdown: [
-      { name: "SaaS Solutions", href: "#" },
-      { name: "Enterprise ERP", href: "#" },
-      { name: "HRIS System", href: "#" },
-    ]
-  },
-  {
-    name: "Portfolio",
-    dropdown: [
-      { name: "Web Projects", href: "#portfolio" },
-      { name: "Mobile Projects", href: "#portfolio" },
-      { name: "UI/UX Case Studies", href: "#portfolio" },
-    ]
-  },
-  {
-    name: "Insight",
-    dropdown: [
-      { name: "Blog", href: "#insight" },
-      { name: "Events", href: "#insight" },
-      { name: "FAQ", href: "#insight" },
-    ]
-  }
-];
+  const navItems = [
+    {
+      name: "Company",
+      dropdown: [
+        { name: "About Us", href: "/company/about-us" },
+        { name: "Our Team", href: "/company/our-team" },
+        { name: "Careers", href: "/company/careers" },
+        { name: "Certifications", href: "/company/certifications" },
+      ]
+    },
+    {
+      name: "Services",
+      dropdown: [
+        { name: "Custom Software", href: "/services/custom-software" },
+        { name: "IT Manpower", href: "/services/it-manpower" },
+        { name: "Web Development", href: "/services/web-development" },
+        { name: "Mobile Development", href: "/services/mobile-development" },
+        { name: "UI/UX Design", href: "/services/ui-ux-design" },
+        { name: "System Testing", href: "/services/system-testing" },
+      ]
+    },
+    {
+      name: "Product",
+      dropdown: [
+        { name: "SaaS Solutions", href: "/product/saas-solutions" },
+        { name: "Enterprise ERP", href: "/product/enterprise-erp" },
+        { name: "HRIS System", href: "/product/hris-system" },
+      ]
+    },
+    {
+      name: "Portfolio",
+      dropdown: [
+        { name: "Web Projects", href: "/portfolio/web-projects" },
+        { name: "Mobile Projects", href: "/portfolio/mobile-projects" },
+        { name: "UI/UX Case Studies", href: "/portfolio/ui-ux-case-studies" },
+      ]
+    },
+    {
+      name: "Insight",
+      dropdown: [
+        { name: "Blog", href: "/insight/blog" },
+        { name: "Events", href: "/insight/events" },
+        { name: "FAQ", href: "/insight/faq" },
+      ]
+    }
+  ];
 
 /**
  * Header component for GeekGarden
