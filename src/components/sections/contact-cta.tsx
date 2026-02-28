@@ -30,7 +30,7 @@ const ContactCTA = () => {
                 Let's talk with our expert
               </h3>
               
-              <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
+                <form className="space-y-4">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <Input 
                     type="text" 
