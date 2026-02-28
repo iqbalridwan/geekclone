@@ -39,8 +39,9 @@ const blogPosts: BlogPost[] = [
 ];
 
 export default function InsightBlog() {
-  return (
-    <section className="bg-[#E1F3FF] py-[80px] md:py-[100px] font-sans">
+    return (
+      <section id="insight" className="bg-[#E1F3FF] py-[80px] md:py-[100px] font-sans">
+
       <div className="container mx-auto px-6 max-w-[1240px]">
         {/* Section Heading */}
         <div className="text-center mb-12">
