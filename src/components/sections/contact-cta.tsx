@@ -6,8 +6,9 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 
 const ContactCTA = () => {
-  return (
-    <section className="bg-[#0D3268] py-[80px] lg:py-[100px] relative overflow-hidden">
+    return (
+      <section id="contact" className="bg-[#0D3268] py-[80px] lg:py-[100px] relative overflow-hidden">
+
       <div className="container mx-auto px-6 lg:px-12">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-16">
           
