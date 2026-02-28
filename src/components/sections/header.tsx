@@ -32,45 +32,45 @@ const navItems = [
   {
     name: "Company",
     dropdown: [
-      { name: "About Us", href: "/about" },
-      { name: "Our Team", href: "/team" },
-      { name: "Careers", href: "/careers" },
-      { name: "Certifications", href: "/certifications" },
+      { name: "About Us", href: "#about" },
+      { name: "Our Team", href: "#team" },
+      { name: "Careers", href: "#careers" },
+      { name: "Certifications", href: "#certifications" },
     ]
   },
   {
     name: "Services",
     dropdown: [
-      { name: "Custom Software", href: "/services/custom-software" },
-      { name: "IT Manpower", href: "/services/it-manpower" },
-      { name: "Web Development", href: "/services/web" },
-      { name: "Mobile Development", href: "/services/mobile" },
-      { name: "UI/UX Design", href: "/services/ui-ux" },
-      { name: "System Testing", href: "/services/testing" },
+      { name: "Custom Software", href: "#services" },
+      { name: "IT Manpower", href: "#services" },
+      { name: "Web Development", href: "#services" },
+      { name: "Mobile Development", href: "#services" },
+      { name: "UI/UX Design", href: "#services" },
+      { name: "System Testing", href: "#services" },
     ]
   },
   {
     name: "Product",
     dropdown: [
-      { name: "SaaS Solutions", href: "/products/saas" },
-      { name: "Enterprise ERP", href: "/products/erp" },
-      { name: "HRIS System", href: "/products/hris" },
+      { name: "SaaS Solutions", href: "#" },
+      { name: "Enterprise ERP", href: "#" },
+      { name: "HRIS System", href: "#" },
     ]
   },
   {
     name: "Portfolio",
     dropdown: [
-      { name: "Web Projects", href: "/portfolio/web" },
-      { name: "Mobile Projects", href: "/portfolio/mobile" },
-      { name: "UI/UX Case Studies", href: "/portfolio/ui-ux" },
+      { name: "Web Projects", href: "#portfolio" },
+      { name: "Mobile Projects", href: "#portfolio" },
+      { name: "UI/UX Case Studies", href: "#portfolio" },
     ]
   },
   {
     name: "Insight",
     dropdown: [
-      { name: "Blog", href: "/blog" },
-      { name: "Events", href: "/events" },
-      { name: "FAQ", href: "/faq" },
+      { name: "Blog", href: "#insight" },
+      { name: "Events", href: "#insight" },
+      { name: "FAQ", href: "#insight" },
     ]
   }
 ];
