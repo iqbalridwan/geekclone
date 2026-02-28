@@ -6,8 +6,9 @@ import React from 'react';
  * and a grid of performance stats on the right.
  */
 const AboutStats: React.FC = () => {
-  return (
-    <section className="relative w-full bg-[#E1F3FF] -mt-10 lg:-mt-20">
+    return (
+      <section id="about" className="relative w-full bg-[#E1F3FF] -mt-10 lg:-mt-20">
+
       <div className="container mx-auto px-4 md:px-6">
         {/* Main Card Container */}
         <div className="bg-white rounded-t-[40px] md:rounded-t-[60px] p-8 md:p-12 lg:p-16 shadow-none flex flex-col lg:flex-row gap-12 lg:gap-20 items-start">
